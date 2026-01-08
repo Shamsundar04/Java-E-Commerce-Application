@@ -1,4 +1,4 @@
-# Mini Amazon – Java Console-Based E-Commerce System
+# Mini Amazon – Java E-Commerce System
 
 A **Java console application** that simulates a mini e-commerce platform similar to Amazon.  
 It supports **Admin and Customer roles**, **product management**, **shopping cart**, and **order handling** — all connected to a **MySQL database** using JDBC.
